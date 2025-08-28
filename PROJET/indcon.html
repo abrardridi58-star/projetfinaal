@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Contactez-nous</h1>
+  <nav>
+    <a href="inde1.html">Accueil</a>
+    <a href="indfe.html">Femme</a>
+    <a href="indho.html">Homme</a>
+    <a href="inden.html">Enfant</a>
+    <a href="indcon.html">Contact</a>
+  </nav>
+</header>
+<main>
+  <form id="contact-form">
+    <h2>Formulaire de contact</h2>
+    <input type="text" id="nom" name="nom" placeholder="Nom complet" required>
+    <input type="email" id="email" name="email" placeholder="Email" required>
+    <input type="text" id="adresse" name="adresse" placeholder="Adresse">
+    <input type="tel" id="tel" name="tel" placeholder="Numéro de téléphone">
+    <textarea id="message" name="message" rows="5" placeholder="Votre message"></textarea>
+    <button type="submit">Envoyer</button>
+  </form>
+</main>
+<footer>
+  <p>&copy; 2025 Boutique Contact</p>
+</footer>
+<script>
+document.getElementById('contact-form').addEventListener('submit', function(e){
+  e.preventDefault();
+  alert("Merci pour votre message ! Nous vous répondrons bientôt.");
+  this.reset();
+});
+</script>
+</body>
+</html>
+
+
+
+
+
+
+
